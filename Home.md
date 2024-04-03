@@ -25,4 +25,9 @@ Next follow the on-line instructions, when done your ESP-ECU is connected and yo
 You can give your camera a name, handy when you have multiple cams.
 You can also set a users password. If someone loggs-in as user, he/she has no access to the settings.
 
-
+## ip address forwarding
+The ESP32-CAM main ui is on default port 80 while the settings and image stream are on port 90 and 91. If you want to if you want to access the camera from outside the network you need to set port forwarding in your browser. If you do that so that the last numbers of the external ports are 80, 90 and 91 :<br>
+- intern port 80 ---> extern port 3380 or any other number ending with 80
+- intern port 90 ---> extern port 3390 (optional if you want to change the settings from remote)
+- intern port 91 ---> extern port 3391
+it will work fine. 
