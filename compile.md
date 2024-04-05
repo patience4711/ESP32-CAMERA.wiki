@@ -5,6 +5,6 @@ The settings you need are:<br>
 
 Now you should be able to compile. When this succeeds you can upload the software to the board. <br>
 boot the board with the following wiring:<br>
-![programming](https://github.com/patience4711/ESP32-CAMERA/assets/12282915/feea2b10-8e00-4809-bee0-8fd6c9050c44)
+![programming](https://github.com/patience4711/ESP32-CAMERA/assets/12282915/feea2b10-8e00-4809-bee0-8fd6c9050c44)<br>
 The serial monitor shows a message "waiting for upload". Click the upload button and watch the oploading process.
 
