@@ -1,4 +1,4 @@
-I always use ARDUINO to compile so my knowledge is restricted to that.<br>
+I always use ARDUINO to compile so my knowledge is limited to that.<br>
 In the sketchbook you need to make a directory with the same name as the .ino file so first you look in the available files for p.e. ESP32-CAM-v1_4.ino and the directory name is in this case ESP32-CAM-v1_4. In this directory yoy copy the files.<br>
 The settings you need are:<br>
 ![ide_settings](https://github.com/patience4711/ESP32-CAMERA/assets/12282915/0f68862f-2f77-49fc-a9ba-198af880e7c1)<br><br>
