@@ -1,7 +1,10 @@
 If we check 'doorbell' in the settings we can use the ESP32-CAM as a doorbell.<br>
-We can connect a piece of wire connected to a small aluminium or copper plate. When we touch that two things will happen:
+We can connect a touch button to the esp that triggers an action when touched. 
+The only touchpin that works on this board is T6 (gpio14). We can connect a piece of wire connected to it. When we touch that two things will happen:
 - the flashled goes on for a predefined time
 - a message is sent via mosquitto
+
+if we solder a small piece of copper sheet to the wire we can increase the sensitivity.
 
 Via the serial console we can tweak the time the led will stay on and the sensitivity of the touch function
 
